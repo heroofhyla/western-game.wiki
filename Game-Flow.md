@@ -10,8 +10,6 @@
 10. Explore the warped town and fight more monsters
 11. Find the **sarsaparilla** to improve your jump height
 12. Reach new areas with your skills
-13. Find the **horseshoes** to fire curving projectiles
-14. Use the horseshoes to hit out-of-reach switches, etc. to reach new paths
-15. Enter the **heart of the warp**
-16. Slay the final boss
-17. Ride off into the sunset as rain begins to fall
+13. Enter the **heart of the warp**
+14. Slay the final boss
+15. Ride off into the sunset as rain begins to fall
